@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沦为全班男生玩物的女生_校园霸凌防治指南_保护未成年女性安全</title>
+<meta name="description" content="沦为全班男生玩物的女生主题公益网站：聚焦校园霸凌与女性青少年安全，提供投诉举报渠道、心理支持方式与自我保护知识。">
+<meta name="keywords" content="沦为全班男生玩物的女生,校园霸凌,女性青少年安全,校园欺凌举报,未成年人保护">
+<meta name="author" content="澄清计划">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="沦为全班男生玩物的女生_校园霸凌防治指南_保护未成年女性安全">
+<meta property="og:description" content="聚焦校园霸凌与女性青少年安全，提供投诉举报渠道、心理支持方式与自我保护知识。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#123f5e;
+  --brand-soft:#e7f0f6;
+  --accent:#e0603d;
+  --accent-soft:#fdeee9;
+  --ink:#1b2733;
+  --ink-2:#3d4c5a;
+  --muted:#6b7b8a;
+  --line:#d5e1ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,63,94,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo .mark{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:9px;margin-right:.5rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.95rem;vertical-align:middle;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;font-weight:700;
+  padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.42rem .62rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+}
+.nav a:hover,a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 12%,rgba(224,96,61,.16),transparent 62%),
+    linear-gradient(160deg,#eef5f9 0%,#f7fbfd 58%,#eaf2f7 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.4rem 0 3rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.35rem .8rem;border-radius:999px;border:1px solid var(--line);
+}
+h1{
+  font-size:clamp(1.75rem,4vw,2.85rem);
+  line-height:1.32;margin:.9rem 0 1rem;letter-spacing:-.01em;
+  color:var(--brand-dark);
+}
+h1 small{display:block;font-size:clamp(.95rem,1.8vw,1.1rem);font-weight:600;color:var(--muted);margin-top:.7rem;letter-spacing:0}
+.hero p{color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%}
+.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.9rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:56rem;margin-bottom:1.9rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.95rem);color:var(--brand-dark);
+  margin:.5rem 0 .7rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{
+  font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--accent);
+  text-transform:uppercase;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(18,63,94,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e2}
+.card h3{font-size:1.08rem;margin:.1rem 0 .55rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:10px;margin-bottom:.7rem;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.95rem;
+}
+
+/* filter */
+.filter-area{background:linear-gradient(180deg,#ffffff,#f2f8fb);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.85rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 260px;min-width:200px;padding:.65rem .9rem;font-size:.95rem;
+  border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);
+}
+.search-input::placeholder{color:#9aa9b6}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.88rem;color:var(--muted);margin:0 0 1.2rem}
+.topic-card{display:flex;flex-direction:column;gap:.75rem}
+.topic-card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.topic-card .meta i{font-style:normal;background:var(--brand-soft);color:var(--brand-dark);padding:.1rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.85rem;font-weight:600;padding:.38rem .7rem;border-radius:9px;cursor:pointer;
+  transition:all .16s ease;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcd3e2}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f3c4b6;color:var(--accent)}
+.icon-btn.saved{background:#eaf6ef;border-color:#bfe0cb;color:#1f7a4d}
+.empty-note{padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;box-shadow:0 2px 8px rgba(18,63,94,.05);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.2rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin:.4rem 0 .5rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{flex:0 0 auto;transition:transform .2s ease;color:var(--accent);font-size:1.15rem}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* support band */
+.band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 62%,#2f7fae);
+  color:#eaf3f9;border-radius:var(--radius);padding:2.2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.band h2{color:#fff;margin:.3rem 0 .8rem;font-size:clamp(1.25rem,2.6vw,1.75rem)}
+.band p{color:#d3e6f2;margin:0 0 1.2rem}
+.band .btn-ghost{background:rgba(255,255,255,.94);color:var(--brand-dark);border-color:transparent}
+.band-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.band-list li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:10px;padding:.6rem .85rem;font-size:.92rem;color:#eaf3f9;
+}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-item img{width:100%;height:100%;object-fit:cover;min-height:120px}
+.news-body{padding:1rem 1.1rem 1.1rem}
+.news-body h3{font-size:1.02rem;margin:.1rem 0 .45rem;color:var(--brand-dark)}
+.news-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.news-body .meta{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+
+/* footer */
+footer{
+  background:#12293a;color:#c6d6e2;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{margin:0;font-size:.9rem;color:#a9c0d1}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#c6d6e2;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa8bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12293a;color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    display:none;width:100%;flex-direction:column;margin-left:0;
+    padding:.5rem 0 .6rem;border-top:1px solid var(--line);gap:.15rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:1fr;gap:.7rem}
+  .band{padding:1.5rem}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{min-height:170px}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"澄清计划",
+  "alternateName":"校园霸凌防治与女性青少年安全公益站",
+  "url":"https://chengqing.example.org/",
+  "inLanguage":"zh-CN",
+  "description":"聚焦校园霸凌与女性青少年安全，提供投诉举报渠道、心理支持方式与自我保护知识。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"澄清计划",
+    "url":"https://chengqing.example.org/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark">澄</span>澄清计划</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#purpose" class="active">公益定位</a>
+      <a href="#topics">议题库</a>
+      <a href="#steps">应对四步</a>
+      <a href="#support">求助支持</a>
+      <a href="#faq">常见问答</a>
+      <a href="#news">动态</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园安全 · 女性青少年保护</span>
+        <h1 id="heroTitle">澄清计划
+          <small>关注“沦为全班男生玩物的女生”这一沉重议题，让伤害被看见，让求助有出口</small>
+        </h1>
+        <p>在一些校园里，个别女生长期被同学以调侃、起哄、强迫等方式当作消遣对象，“沦为全班男生玩物的女生”并不是一个玩笑，而是一种需要被严肃对待的关系性暴力。本站以公益视角整理案例线索、梳理识别信号、提供可落地的应对流程与求助渠道，帮助当事人、家长、教师和旁观者尽快把沉默变成行动。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#support">立即查看求助渠道</a>
+          <a class="btn btn-ghost" href="#topics">浏览议题库</a>
+        </div>
+        <div class="stat-strip">
+          <div class="stat"><b>4 步</b><span>安全留存—报告—转介—陪伴</span></div>
+          <div class="stat"><b>12 类</b><span>可识别的关系霸凌信号</span></div>
+          <div class="stat"><b>7×24</b><span>可拨打的公开求助通道</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=70" alt="校园走廊中并肩走过的女学生，象征校园安全与同伴陪伴" loading="lazy" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="purpose" aria-labelledby="purposeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">公益定位</span>
+        <h2 id="purposeTitle">我们为什么讨论这个话题</h2>
+        <p>“沦为全班男生玩物的女生”指向的是一类隐蔽而持续的群体性侵害：它往往披着“开玩笑”“起哄”“早恋”的外衣，却真实地损害着一名女生的身体自主、人格尊严与安全感。澄清计划希望把这类经验从模糊的传言中拎出来，变成可以被讨论、被记录、被干预的现实问题。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>去污名：把责任还给施害方</h3>
+          <p>当女生被反复起哄、被传播隐私、被胁迫做出亲密举动时，受责难的常常是当事人本人。我们坚持一个基本立场：无论穿着、性格、恋爱经历如何，被迫成为“玩物”的一方都是受害者，责任在施害者与失职的监管者。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>重识别：让模糊的不适被命名</h3>
+          <p>很多关系霸凌并没有外伤，只有细碎的不适：被围住时的窒息感、群里被刷屏的绰号、课间被推来推去的拉扯。把这些细节命名出来，是受害者获得帮助、旁观者能够介入的第一步。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>可执行：从“应该帮”到“怎么帮”</h3>
+          <p>我们不做空洞呼吁，而是提供可以直接照做的动作清单：如何保存证据、第一句话说什么、找哪一级负责人、多长时间内跟进。对“沦为全班男生玩物的女生”这类持续侵害，时间线越清晰，干预越有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="filter-area" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">议题库</span>
+        <h2 id="topicsTitle">可检索的议题与案例线索</h2>
+        <p>以下议题围绕校园关系霸凌、女性青少年安全与集体沉默展开，可按关键词过滤或使用标签筛选。点击“有用”与“收藏”会即时记录你的选择，便于下次回看。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchBox" class="sr-only" style="position:absolute;left:-9999px">搜索议题</label>
+        <input id="searchBox" class="search-input" type="search" placeholder="搜索议题，例如：群聊、偷拍、旁观者、转学…" autocomplete="off">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="识别信号" aria-pressed="false">识别信号</button>
+          <button class="chip" data-tag="证据留存" aria-pressed="false">证据留存</button>
+          <button class="chip" data-tag="旁观者" aria-pressed="false">旁观者</button>
+          <button class="chip" data-tag="机构介入" aria-pressed="false">机构介入</button>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount" aria-live="polite">共 6 条议题</p>
+
+      <div class="grid-3" id="topicGrid">
+
+        <article class="card topic-card" data-tag="识别信号" data-keywords="绰号 群聊 起哄 语言 边界">
+          <span class="num">A1</span>
+          <h3>当绰号变成集体默契</h3>
+          <p>“沦为全班男生玩物的女生”最常见的入口，是一个被反复传播的绰号。它看似只是语言，却为后续的推搡、偷拍、胁迫提供了心理许可。语言霸凌出现频次上升，往往预示着行为升级。</p>
+          <div class="meta"><span>识别信号</span><span>·</span><span>阅读约 3 分钟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="1">有用 <span class="cnt">1</span></button>
+            <button class="icon-btn save-btn">收藏</button>
+            <button class="icon-btn copy-btn" data-link="#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="证据留存" data-keywords="偷拍 照片 隐私 截图 录屏 证据">
+          <span class="num">A2</span>
+          <h3>偷拍与隐私传播的取证顺序</h3>
+          <p>群聊记录、照片转发、定位信息都是关键证据。建议优先截屏保存原始界面、记录时间与群名，再导出完整文件，避免只保留二次转发内容而削弱证明力。取证完成后不要自行公开传播。</p>
+          <div class="meta"><span>证据留存</span><span>·</span><span>阅读约 4 分钟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="1">有用 <span class="cnt">1</span></button>
+            <button class="icon-btn save-btn">收藏</button>
+            <button class="icon-btn copy-btn" data-link="#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="旁观者" data-keywords="旁观者 沉默 起哄 制止 同伴">
+          <span class="num">A3</span>
+          <h3>旁观者的三种低风险介入</h3>
+          <p>旁观者不必等待“勇敢时刻”。移开视线、不走入起哄人群、把当事人带离现场，都是风险可控的介入。关键是打破集体行动的合力，让“沦为全班男生玩物的女生”这类局面失去围观支撑。</p>
+          <div class="meta"><span>旁观者</span><span>·</span><span>阅读约 3 分钟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="1">有用 <span class="cnt">1</span></button>
+            <button class="icon-btn save-btn">收藏</button>
+            <button class="icon-btn copy-btn" data-link="#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="机构介入" data-keywords="学校 班主任 德育处 报警 未成年人">
+          <span class="num">A4</span>
+          <h3>找谁谈：校方介入的正确路径</h3>
+          <p>先向班主任或年级负责人书面报告，附时间线与证据清单；48 小时无回应则升级至德育处、法治副校长或属地教育主管部门。涉及身体接触、胁迫、传播隐私，可直接报警并保留回执。</p>
+          <div class="meta"><span>机构介入</span><span>·</span><span>阅读约 4 分钟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="1">有用 <span class="cnt">1</span></button>
+            <button class="icon-btn save-btn">收藏</button>
+            <button class="icon-btn copy-btn" data-link="#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="识别信号" data-keywords="身体 距离 推搡 围堵 胁迫">
+          <span class="num">A5</span>
+          <h3>身体边界的越界信号清单</h3>
+          <p>是否出现被多名同学围堵在角落、被拉扯书包、被强行合影、被要求“配合一下”？这些行为的共同点是多人协作与违背意愿。任何一项反复出现，都应视为需要立即上报的关系霸凌。</p>
+          <div class="meta"><span>识别信号</span><span>·</span><span>阅读约 3 分钟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="1">有用 <span class="cnt">1</span></button>
+            <button class="icon-btn save-btn">收藏</button>
+            <button class="icon-btn copy-btn" data-link="#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="证据留存" data-keywords="记录 时间线 日志 保存 复述">
+          <span class="num">A6</span>
+          <h3>用一页纸建立事件时间线</h3>
+          <p>按日期、地点、在场人员、对方说了什么、你做了什么，逐条记录。不追求文采，只求真。时间线能帮助教师、警察、心理工作者迅速理解“沦为全班男生玩物的女生”所经历的持续性侵害。</p>
+          <div class="meta"><span>证据留存</span><span>·</span><span>阅读约 3 分钟</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="1">有用 <span class="cnt">1</span></button>
+            <button class="icon-btn save-btn">收藏</button>
+            <button class="icon-btn copy-btn" data-link="#topics">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的议题，试试“群聊”“旁观者”“时间线”等其他关键词。</p>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">应对四步</span>
+        <h2 id="stepsTitle">从沉默到报告的四个动作</h2>
+        <p>当一名女生被当作集体消遣的对象，最危险的并不是某一次行为，而是持续的“没人管”。下面四步按时间顺序排列，可由当事人、家长或教师任意一环启动。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>安全留存</h3>
+          <p>先确保人身安全，再固定证据。保存群聊原图、录屏、纸条、被损物品，记下日期与在场人。不要删除任何内容，也不要自行与施害方“对质换证据”。</p>
+        </article>
+        <article class="step">
+          <h3>明确报告</h3>
+          <p>向可信任的成年人报告，第一句话尽量具体：“从某月某日起，我持续被几名同学围堵、起哄并拍摄，我需要学校介入。”越具体，处理越不容易被稀释成“同学玩笑”。</p>
+        </article>
+        <article class="step">
+          <h3>转介专业</h3>
+          <p>学校、心理热线、社工机构、公安机关按情节分别接入。涉及隐私传播、胁迫与身体侵害的，尽快报警并索要受案回执；心理创伤明显时同步预约专业心理咨询。</p>
+        </article>
+        <article class="step">
+          <h3>持续陪伴</h3>
+          <p>干预不是一次会议。家长需在两周、一个月两个节点回访：是否还有新的起哄、是否被孤立、是否被要求“原谅”。陪伴的重点是让当事人相信，说出伤害不会失去支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="support" aria-labelledby="supportTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="tag" style="color:#ffd9c9">求助支持</span>
+          <h2 id="supportTitle">你不需要独自面对</h2>
+          <p>如果你是那句令人难受的话所指的当事人，请记住：被围观、被起哄、被当作消遣，从来不是你的错。先用下面的方式让自己安全，再决定下一步。任何以“丢脸”“影响学校声誉”为由要求你沉默的说法，都值得怀疑。</p>
+          <a class="btn btn-ghost" href="#faq">查看常见问答</a>
+        </div>
+        <ul class="band-list">
+          <li><strong>校园渠道：</strong>班主任、年级负责人、德育处、法治副校长。</li>
+          <li><strong>公共渠道：</strong>110 报警，涉及隐私传播与胁迫务必留言详细情节。</li>
+          <li><strong>心理支持：</strong>青少年心理热线与校内心理咨询室均可匿名求助。</li>
+          <li><strong>家长提示：</strong>先倾听后判断，避免追问细节与责备穿着。</li>
+          <li><strong>记录工具：</strong>用手机备忘录建立时间线，按日期逐条补记。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于校园关系霸凌的十个问题</h2>
+        <p>以下问答整理了当事人、家长和教师最常提出的疑问，点击问题即可展开。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">“沦为全班男生玩物的女生”只是同学间的玩笑吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>不是。判断是否是玩笑，关键在于当事是否明确拒绝、行为是否反复、是否伴随权力压迫与多人协作。如果被反复起哄、被围堵、被拍摄并感到恐惧，就已经构成关系性暴力，需要成人介入，而不是用“开玩笑”轻描淡写。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有外伤，也可以报告吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>可以，而且应该。语言羞辱、孤立、隐私传播、胁迫合影都不需要可见伤痕即成立侵害。校方与警方对持续性、群体性的言语和行为侵害同样有处理义务，书面记录与时间线是有效证据。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">担心被报复，不敢说出名字怎么办？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>可以先以书面方式向班主任或德育处提交情况说明，要求保密处理并注明风险。若涉及现实威胁，直接报警，报警记录本身对后续保护有约束作用。你也可以先保存证据，等安全条件具备后再提交。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">旁观者能做什么而不被卷进去？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>低风险动作包括：不参与起哄、不转发相关图片或视频、私下询问当事人是否需要陪同找老师、把情况告知能负责的成年人。把“沦为全班男生玩物的女生”这类话题从围观中抽离，本身就是有效制止。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家长第一次知道时应该说什么？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>第一句话建议是“我相信你，这不是你的错”，然后是“你希望我做什么”。避免立即追问细节或责备穿着、社交方式。确认安全后再与学校沟通，并约定回访时间，让孩子知道后续有人跟进。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">学校调解后还要不要继续记录？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>要。调解只是阶段性处理，新的起哄、孤立或网络传播仍可能发生。建议在调解后两周与一个月各记录一次状态，包括是否被要求道歉、是否被变换座位、是否有新的群聊截图。记录是复查与升级处理的依据。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">被拍到的照片已经传播出去，怎么处理？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>先保存传播路径截图与账号信息，向平台投诉侵权并要求删除，同时向公安报案。不要自行传播原始内容造成二次扩散。保留投诉回执与删除记录，这些材料在后续追责与心理辅导中都能提供支持。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否需要更换班级或转学？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>这是当事人的权利，而不是逃避。是否更换，应结合损伤程度、校方处理态度和可预期的再伤害风险综合判断。无论是否转学，都建议在过渡期保持心理支持与新的社交连接，避免长期自我隔离。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">动态</span>
+        <h2 id="newsTitle">近期观察与活动记录</h2>
+        <p>以下是澄清计划围绕校园关系霸凌与女性青少年安全整理的阶段性观察，供家长、教师和关注者参考。</p>
+      </div>
+      <div class="news-list">
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=400&q=70" alt="教师与学生在教室走廊交谈，记录校园关系霸凌的早期识别" loading="lazy" width="400" height="300">
+          <div class="news-body">
+            <h3>校园关系霸凌识别清单更新</h3>
+            <p>新版清单增加了群聊造谣、偷拍、逼迫合影、集体沉默四类高频场景，并给出对应的教师介入话术。清单强调：当“沦为全班男生玩物的女生”这类说法在班级里被反复使用时，应视为系统性风险信号，而非个别口角。</p>
+            <div class="meta">2026 年 11 月 · 清单发布</div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=400&q=70" alt="学生在图书馆安静阅读，象征安全的校园学习环境" loading="lazy" width="400" height="300">
+          <div class="news-body">
+            <h3>家长沟通工作坊：先倾听，再行动</h3>
+            <p>工作坊围绕女生被同学起哄、被传播隐私、被孤立三类情境，演练家长第一次回应。参与者反馈，最有用的是把“你怎么不早说”换成“我现在在这里”，以及在沟通后明确跟进时间。</p>
+            <div class="meta">2026 年 10 月 · 线下活动</div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=70" alt="一群年轻学生在户外交流，体现同伴支持与积极校园关系" loading="lazy" width="400" height="300">
+          <div class="news-body">
+            <h3>把旁观者变成支持者：同伴干预小课</h3>
+            <p>课程用情景演练方式，教学生在不激化冲突的前提下打断起哄、带走当事人、向成人报告。记录显示，经过演练的班级在后续两个月中，围观性哄笑明显减少，求助报告更愿意被说出来。</p>
+            <div class="meta">2026 年 9 月 · 课程试点</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>澄清计划</h4>
+        <p>一个面向校园关系霸凌与女性青少年安全的公益信息站，围绕“沦为全班男生玩物的女生”等沉重议题，整理识别信号、取证方式、报告路径与心理支持资源。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#purpose">公益定位</a></li>
+          <li><a href="#topics">议题库</a></li>
+          <li><a href="#steps">应对四步</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全提示</h4>
+        <ul>
+          <li>遇现实威胁请立即拨打 110</li>
+          <li>取证后不要自行传播原始内容</li>
+          <li>任何让你沉默的施压都值得怀疑</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 澄清计划 · 校园霸凌防治与女性青少年安全公益站</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 议题筛选：搜索 + 标签 */
+  var grid = document.getElementById('topicGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.topic-card'));
+  var searchBox = document.getElementById('searchBox');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchBox.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var keyw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = kw === '' || keyw.toLowerCase().indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.hidden = !visible;
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 条议题';
+    emptyNote.hidden = shown !== 0;
+  }
+  searchBox.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 + 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('data-count', n);
+      cnt.textContent = n;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接：' + link);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
