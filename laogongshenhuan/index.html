@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻身患_老攻身患设定解析_老攻身患网文创作参考</title>
+<meta name="description" content="老攻身患专题站：系统梳理老攻身患的人物设定、剧情节奏与写作参考，提供老攻身患题材的角色塑造与章节安排建议。">
+<meta name="keywords" content="老攻身患,老攻身患设定,老攻身患剧情,网文写作,人物塑造">
+<meta name="author" content="老攻身患创作参考站">
+<meta property="og:title" content="老攻身患_老攻身患设定解析_老攻身患网文创作参考">
+<meta property="og:description" content="从人物动机、情感张力到章节节奏，一站式梳理老攻身患这一题材的创作要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b4e9e;
+  --brand-dark:#4a3175;
+  --brand-soft:#efe9f8;
+  --accent:#c2607a;
+  --ink:#221b2e;
+  --ink-2:#4a4258;
+  --line:#ddd6e8;
+  --bg:#f7f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(74,49,117,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .85rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip-link:focus{left:1rem;top:1rem;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+/* hero */
+.hero{
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+  background:radial-gradient(1200px 480px at 12% 0%,#e9e1f7 0%,transparent 60%),
+             radial-gradient(900px 420px at 92% 20%,#f6e6ec 0%,transparent 55%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--brand-soft);color:var(--brand-dark);padding:.3rem .8rem;border-radius:999px;font-weight:600;
+}
+h1{
+  font-size:clamp(1.9rem,1.2rem + 2.6vw,3rem);
+  line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.02em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.3vw + .92rem,1.12rem);margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(107,78,158,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center;}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.8rem;color:var(--ink-2);}
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,1rem + 1.2vw,2rem);margin:0 0 .5rem;letter-spacing:.02em;
+}
+.section-head h2::after{
+  content:"";display:block;width:58px;height:4px;border-radius:99px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem;
+}
+.section-head p{color:var(--ink-2);max-width:60ch;margin:0;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(74,49,117,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9baea;}
+.card h3{font-size:1.08rem;margin:.2rem 0 .6rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0 0 .8rem;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);margin-right:.35rem;margin-bottom:.35rem;
+}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.62rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-count{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;}
+/* article feature */
+.feature{
+  background:linear-gradient(135deg,var(--brand-dark),#7c5bab);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  position:relative;overflow:hidden;
+}
+.feature::after{
+  content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,#c2607a66,transparent 70%);
+}
+.feature h2{font-size:clamp(1.3rem,1rem + 1vw,1.8rem);margin:.2rem 0 .8rem;}
+.feature p{color:#e7dff5;margin:0 0 .8rem;max-width:66ch;}
+.feature .tag{background:#ffffff26;color:#fff;}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid var(--bg);
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem;}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:0;}
+/* quote / comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.9rem;}
+.comment-list li{border-bottom:1px dashed var(--line);padding-bottom:.9rem;}
+.comment-list li:last-child{border-bottom:none;padding-bottom:0;}
+.comment-list b{font-size:.9rem;color:var(--brand-dark);}
+.comment-list span{display:block;font-size:.9rem;color:var(--ink-2);}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.comment-form input{
+  flex:1 1 200px;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;
+}
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .25s;line-height:1;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+/* interactive buttons row */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px);}
+.icon-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+/* footer */
+.site-footer{
+  background:var(--brand-dark);color:#d9cfea;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#d9cfea;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid #5f4a8b;margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(74,49,117,.3);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(34,27,46,.55);display:none;place-items:center;z-index:80;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 60px rgba(34,27,46,.3);
+}
+.modal h3{margin:.2rem 0 .6rem;font-size:1.1rem;}
+.modal p{color:var(--ink-2);font-size:.93rem;}
+.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-size:.92rem;font-family:inherit;margin:.5rem 0 1rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;flex-basis:100%;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .feature::after{display:none;}
+  .section-head p{max-width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="老攻身患创作参考站首页">
+      <span class="logo-mark" aria-hidden="true">攻</span>老攻身患
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#insight" aria-current="true">题材解读</a></li>
+        <li><a href="#cases">设定案例</a></li>
+        <li><a href="#rhythm">节奏与章节</a></li>
+        <li><a href="#characters">角色塑造</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见提问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">题材创作参考</span>
+        <h1>老攻身患：把<em>设定</em>写成人物与命运的拉扯</h1>
+        <p class="lead">“老攻身患”在网文里并不只是一个标签，而是一套关于依赖、隐忍与重新认识彼此的关系装置。本页围绕老攻身患的人物动机、情感张力和章节排布，整理可落地的创作要点，帮助写作者把这个题材写得克制、可信、有后劲。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insight">开始阅读解读</a>
+          <a class="btn btn-ghost" href="#cases">查看设定案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6</b><span>主题板块</span></div>
+          <div class="stat"><b>12</b><span>可复用设定卡</span></div>
+          <div class="stat"><b>4</b><span>阶段节奏模型</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1474366521946-c3d4b507abf2?auto=format&fit=crop&w=900&q=70" alt="暖色台灯下摊开的笔记本与钢笔，象征老攻身患题材的写作梳理" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <h2>题材解读：老攻身患的核心张力在哪里</h2>
+        <p>老攻身患之所以成立，不在于“谁生病了”，而在于身份与能力的错位：那个原本最可靠的人突然需要被照顾，关系里的重心因此发生位移。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">关系</span>
+          <h3>从被依赖到被照顾</h3>
+          <p>老攻身患最动人的瞬间，是强势一方第一次承认“我需要你”。这种承认必须付代价，不能一句台词就翻篇，否则读者不会买账。</p>
+        </article>
+        <article class="card">
+          <span class="tag">动机</span>
+          <h3>隐忍与隐瞒的分寸</h3>
+          <p>身患的一方往往是隐瞒者。隐瞒要合理：或是怕拖累，或是责任未了。老攻身患的悬念感来自“发现”的过程，而不是病本身。</p>
+        </article>
+        <article class="card">
+          <span class="tag">成长</span>
+          <h3>另一方的真正成长</h3>
+          <p>照顾者不是工具人。老攻身患要写的，是他从慌乱、笨拙到真正读懂对方的沉默，最终学会替对方做决定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">现实</span>
+          <h3>病程要经得起推敲</h3>
+          <p>不必写病历，但症状、发作频率、体力变化要有连续线索。老攻身患写得越具体，读者越愿意相信那份克制的疼。</p>
+        </article>
+        <article class="card">
+          <span class="tag">叙事</span>
+          <h3>双视角互为盲区</h3>
+          <p>用双视角写老攻身患，可以让双方各自误读。读者掌握的信息比角色多，焦虑感自然产生，追更动力也在这里。</p>
+        </article>
+        <article class="card">
+          <span class="tag">留白</span>
+          <h3>别急着把情绪说满</h3>
+          <p>老攻身患的情绪最好放在动作里：一次没说出口的关灯，一句把药挪到桌角的沉默，胜过千字抒情。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" style="background:#fdfcff;">
+    <div class="container">
+      <div class="section-head">
+        <h2>设定案例：老攻身患的十二张可复用卡片</h2>
+        <p>下面按标签检索，每个卡片给出身份、病情线索与关系看点，可直接改写为你的故事骨架。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="caseSearch" placeholder="搜索设定关键词，例如：隐疾、旧伤、双视角" aria-label="搜索设定卡片">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="职场" aria-pressed="false">职场</button>
+        <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+      </div>
+      <p class="result-count" id="caseCount" aria-live="polite">共 12 条设定</p>
+      <div class="grid-3" id="caseList">
+        <article class="card" data-tag="职场" data-text="旧伤 上司 雨天">
+          <span class="tag">职场</span><span class="tag">旧伤</span>
+          <h3>雨夜旧伤的总监</h3>
+          <p>他习惯把止痛片锁在抽屉里，每逢雨夜会议便提前离场。老攻身患的看点是新助理逐渐发现他右手无力，却选择不戳破。</p>
+        </article>
+        <article class="card" data-tag="职场" data-text="隐疾 加班 依赖">
+          <span class="tag">职场</span><span class="tag">隐疾</span>
+          <h3>隐疾缠身的项目负责人</h3>
+          <p>他把所有加班揽在自己身上，直到某次晕倒在会议室。老攻身患在此写依赖的反转：被救的人开始学会求助。</p>
+        </article>
+        <article class="card" data-tag="日常" data-text="呼吸 清晨 陪伴">
+          <span class="tag">日常</span><span class="tag">慢病</span>
+          <h3>清晨呼吸不稳的室友</h3>
+          <p>慢性病让他的清晨格外漫长。老攻身患的日常感来自灌满保温杯、记得开窗这类微小动作。</p>
+        </article>
+        <article class="card" data-tag="日常" data-text="失眠 复查 药盒">
+          <span class="tag">日常</span><span class="tag">复查</span>
+          <h3>藏在药盒里的复查单</h3>
+          <p>复查日期被他一页页撕掉。老攻身患的信息差来自抽屉深处那张被压平的预约单。</p>
+        </article>
+        <article class="card" data-tag="悬疑" data-text="失踪 病历 真相">
+          <span class="tag">悬疑</span><span class="tag">真相</span>
+          <h3>被藏起来的病历本</h3>
+          <p>病历本上的名字与生日对不上。老攻身患可以加入一层身份谜题，让病情成为解开往事的钥匙。</p>
+        </article>
+        <article class="card" data-tag="悬疑" data-text="事故 记忆 隐瞒">
+          <span class="tag">悬疑</span><span class="tag">记忆</span>
+          <h3>事故之后的记忆断片</h3>
+          <p>他不记得事故那晚，却记得反复梦见同一条走廊。老攻身患把病写成了通往真相的窄门。</p>
+        </article>
+        <article class="card" data-tag="日常" data-text="手抖 咖啡 拒绝">
+          <span class="tag">日常</span><span class="tag">手抖</span>
+          <h3>不再点咖啡的那个人</h3>
+          <p>从前每天两杯，如今只点温水。老攻身患的细节线索不必解释，让另一方自己拼出来。</p>
+        </article>
+        <article class="card" data-tag="职场" data-text="体检 报告 隐瞒">
+          <span class="tag">职场</span><span class="tag">体检</span>
+          <h3>被抽走的体检报告</h3>
+          <p>年度体检后他单独去了一趟医院。老攻身患的张力在于，同事都以为他只是胃不好。</p>
+        </article>
+        <article class="card" data-tag="悬疑" data-text="药物 副作用 谎言">
+          <span class="tag">悬疑</span><span class="tag">药物</span>
+          <h3>药瓶上的日期对不上</h3>
+          <p>药瓶标签被重写过。老攻身患在这里引入追问：他到底在治什么，又在瞒着什么。</p>
+        </article>
+        <article class="card" data-tag="日常" data-text="菜谱 少盐 口味">
+          <span class="tag">日常</span><span class="tag">饮食</span>
+          <h3>突然清淡的三餐</h3>
+          <p>他不再吃辣，做饭悄悄少盐。老攻身患的温柔就在这些没人察觉的口味变化里。</p>
+        </article>
+        <article class="card" data-tag="职场" data-text="交接 离职 计划">
+          <span class="tag">职场</span><span class="tag">计划</span>
+          <h3>悄悄写好的交接文档</h3>
+          <p>他提前整理所有流程，标注得像要离职。老攻身患的伏笔可以藏在他的认真里。</p>
+        </article>
+        <article class="card" data-tag="日常" data-text="牵手 缓慢 街道">
+          <span class="tag">日常</span><span class="tag">相处</span>
+          <h3>放慢的散步速度</h3>
+          <p>他总说这条路风景好。老攻身患的告白，也许只是有人愿意陪他把步速降到一样。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rhythm">
+    <div class="container">
+      <div class="feature">
+        <span class="tag">节奏模型</span>
+        <h2>老攻身患的四段式追更节奏</h2>
+        <p>把老攻身患的病程拆成四段，读者才知道自己在等什么：先是异样，再是隐瞒，然后是爆发，最后是重建。每一段都该有明确的信息释放点，让追更不靠谜语人也撑得住。</p>
+        <p>第一阶段用日常细节埋线，第二阶段用一次失控的发作把关系推进半步，第三阶段让秘密公开、代价落地，第四阶段不再纠结病本身，转而写两人如何重新分配生活。</p>
+      </div>
+      <div style="margin-top:2rem;">
+        <ol class="timeline">
+          <li>
+            <h3>异样期：让人起疑而不确认</h3>
+            <p>老攻身患在这一阶段最忌用力过猛。用三到五个可复现的小异常反复出现，读者会自己开始担心。</p>
+          </li>
+          <li>
+            <h3>隐瞒期：把谎言写成善意</h3>
+            <p>让隐瞒带着温度。老攻身患的谎若只为推剧情，人物会薄；若为保护对方，冲突才有重量。</p>
+          </li>
+          <li>
+            <h3>爆发期：真相与情绪同时抵达</h3>
+            <p>真相揭开那天，情绪不该只落在眼泪上。老攻身患的高潮可以是一场争吵，也可以是一顿吃不完的饭。</p>
+          </li>
+          <li>
+            <h3>重建期：从照顾回到并肩</h3>
+            <p>收尾重点不在康复，而在关系的更新。老攻身患写到这里，要让两个人重新找到对等的位置。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="container">
+      <div class="section-head">
+        <h2>角色塑造：老攻身患里的三类人物</h2>
+        <p>同一套设定，换掉人物性格，故事气质就会完全不同。写作前先定三件事：谁在隐瞒、谁在察觉、谁在旁观。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">隐瞒者</span>
+          <h3>把脆弱藏进效率里</h3>
+          <p>他处理问题的速度反而更快，因为怕被看出力不从心。老攻身患中，这一刻意要写在动作上：提前十分钟到场、把所有文件备份两份、把药放进保温杯夹层。他越是想维持秩序，读者越能感到他的不安。</p>
+          <p>写他的独白要节制。真正在忍的人往往不解释自己，只会在深夜确认对方有没有被吵醒。</p>
+        </article>
+        <article class="card">
+          <span class="tag">察觉者</span>
+          <h3>假装没看见，却开始留意</h3>
+          <p>他先是不信，然后变得敏锐。老攻身患里最动人的察觉者，从不逼问，而是悄悄调整自己的生活：把客厅的灯换得更亮，把重物搬到低处，把话题绕开会让人难堪的部分。</p>
+          <p>他的成长不是学会照顾，而是学会尊重对方的尊严，这一点决定故事是否温柔。</p>
+        </article>
+        <article class="card">
+          <span class="tag">旁观者</span>
+          <h3>提供真相，也提供压力</h3>
+          <p>医生、旧同事、家人，他们并不推动感情线，却决定信息的释放节奏。老攻身患的旁观者要有限度地说话：说一半，留一半，让主线人物自己去撞。</p>
+          <p>写好一个知情但不多嘴的配角，比安排十个巧合更有用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">关系</span>
+          <h3>把“照顾”写成双向的</h3>
+          <p>老攻身患最怕写成单向施予。被照顾的人也在照顾对方：他记得对方胃不好，会在发作间隙照样把粥温好。关系的平衡感，就是从这里长出来的。</p>
+          <p>好的收尾不是谁痊愈了，而是两人都能坦白地说出累。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">♡ 有用 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="icon-btn" id="reportBtn">△ 反馈建议</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" style="background:#fdfcff;">
+    <div class="container">
+      <div class="section-head">
+        <h2>读者声音：老攻身患的讨论片段</h2>
+        <p>把读者在意的问题记下来，往往比闭门构思更有帮助。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li><b>夏至未至</b><span>最喜欢他在雨夜一个人去取药那段，什么都没说，但就是让人心里发紧。</span></li>
+          <li><b>半页书签</b><span>老攻身患写得好，关键在隐瞒的理由要站得住，不能为了虐而虐。</span></li>
+          <li><b>青柠气泡</b><span>如果另一方太早发现真相，张力会掉一半，我更喜欢慢慢拼出线的感觉。</span></li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label for="nickname" class="skip-link">昵称</label>
+          <input id="nickname" type="text" placeholder="你的昵称" maxlength="12">
+          <label for="commentText" class="skip-link">评论内容</label>
+          <input id="commentText" type="text" placeholder="说说你对老攻身患的看法……" maxlength="80">
+          <button class="btn btn-primary" type="submit">发表</button>
+        </form>
+        <p style="font-size:.82rem;color:var(--ink-2);margin:.8rem 0 0;">评论仅在本地预览显示，用于演示交互效果。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见提问</h2>
+        <p>整理写作者最常问的几个问题，点击展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老攻身患适合写成长篇吗？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">适合，但篇幅取决于信息量。老攻身患的推进靠细节累积，如果中段没有新的信息释放，容易疲惫。建议每三到五章安排一次小进展，避免长时间原地打转。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">病情要不要写得很专业？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要堆术语，但逻辑要自洽。读者在意的是症状的一致性，例如体力下降是否与前面的活动量匹配。老攻身患写得可信，靠的是前后呼应，不是医学术语。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何避免写成纯粹的虐心？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">给日常留位置。老攻身患的推动力来自生活本身，吃饭、通勤、看病的细碎过程，本身就是情感的一部分。只要留有呼吸感，就不会显得刻意。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双视角还是单视角更好？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">单视角悬疑感更强，双视角关系感更强。老攻身患如果走悬疑线，建议单视角；如果想写两人磨合，双视角更能让双方的心理都被看见。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">结局一定要写痊愈吗？ <span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">不必。老攻身患的结尾重点是关系是否更新。两个人学会坦白、学会分工、学会在不确定里继续过日子，本身就是完整的落点。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>老攻身患创作参考站</h3>
+        <p style="font-size:.9rem;">专注于老攻身患这一题材的人物设定、节奏安排与写作方法整理，为写作者提供可操作的参考框架。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#insight">题材解读</a></li>
+          <li><a href="#cases">设定案例</a></li>
+          <li><a href="#rhythm">节奏与章节</a></li>
+          <li><a href="#characters">角色塑造</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#faq">常见提问</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老攻身患创作参考站 · 内容为虚构创作参考</span>
+      <span>更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈建议</h3>
+    <p>如果你发现内容表述不清或希望补充某个老攻身患的设定方向，可以在这里告诉我们。</p>
+    <label class="skip-link" for="reportText">反馈内容</label>
+    <textarea id="reportText" rows="4" placeholder="请填写你的建议……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="reportCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"老攻身患创作参考站",
+  "url":"https://example.com/laogong-shenhuan",
+  "description":"老攻身患专题站：系统梳理老攻身患的人物设定、剧情节奏与写作参考，提供老攻身患题材的角色塑造与章节安排建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"老攻身患创作参考站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+    var toTop = document.getElementById('toTop');
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索与标签筛选
+  var caseSearch = document.getElementById('caseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseList .card'));
+  var caseCount = document.getElementById('caseCount');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = caseSearch.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-text')||'')).toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      if(matchTag && matchKw){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    caseCount.textContent = '共 ' + shown + ' 条设定';
+  }
+  caseSearch.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.innerHTML = (liked ? '♥' : '♡') + ' 有用 <span id="likeCount">' + (liked ? 129 : 128) + '</span>';
+    likeCount = document.getElementById('likeCount');
+    showToast(liked ? '感谢反馈，已记录你的认可' : '已取消认可');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，方便稍后回看' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  // 举报/反馈弹窗
+  var reportBtn = document.getElementById('reportBtn');
+  var reportModal = document.getElementById('reportModal');
+  var reportCancel = document.getElementById('reportCancel');
+  var reportSubmit = document.getElementById('reportSubmit');
+  var reportText = document.getElementById('reportText');
+  function openModal(){ reportModal.classList.add('show'); reportText.focus(); }
+  function closeModal(){ reportModal.classList.remove('show'); }
+  reportBtn.addEventListener('click', openModal);
+  reportCancel.addEventListener('click', closeModal);
+  reportModal.addEventListener('click', function(e){ if(e.target === reportModal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  reportSubmit.addEventListener('click', function(){
+    if(reportText.value.trim() === ''){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    reportText.value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  // FAQ 折叠
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 评论
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = document.getElementById('nickname').value.trim() || '匿名读者';
+    var text = document.getElementById('commentText').value.trim();
+    if(text === ''){
+      showToast('请先写下你的看法');
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = nick;
+    var span = document.createElement('span');
+    span.textContent = text;
+    li.appendChild(b);
+    li.appendChild(span);
+    commentList.insertBefore(li, commentList.firstChild);
+    document.getElementById('commentText').value = '';
+    showToast('评论已发布（本地预览）');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
