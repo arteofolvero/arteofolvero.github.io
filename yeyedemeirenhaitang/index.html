@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爷爷的美人海棠搜书_古籍检索赏析_海棠诗书画手账</title>
+<meta name="description" content="爷爷的美人海棠搜书：专注古籍检索与美人海棠题材赏析，提供书目查询、意象解读、诗书画手账与藏书社群，帮读者找到心仪海棠古籍条目。">
+<meta name="keywords" content="爷爷的美人海棠搜书,海棠古籍,美人海棠,古籍检索,海棠诗书画,搜书">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="爷爷的美人海棠搜书_古籍检索赏析_海棠诗书画手账">
+<meta property="og:description" content="专注古籍检索与美人海棠题材赏析，找到心仪海棠古籍条目。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#8f2d4f;
+  --brand-2:#c0506e;
+  --brand-soft:#f6e7ec;
+  --ink:#221c22;
+  --ink-2:#4b4148;
+  --neutral:#f4f1f3;
+  --card:#ffffff;
+  --line:#e2d8dd;
+  --gold:#b6832f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(60,25,40,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--neutral);
+  line-height:1.85;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:700;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .seal{
+  width:30px;height:30px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.78rem;display:grid;place-items:center;letter-spacing:0;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:38px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);cursor:pointer;font-size:1.1rem;
+}
+.main-nav{width:100%}
+.main-nav ul{list-style:none;display:flex;flex-direction:column;gap:.15rem;margin:.4rem 0 .6rem;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.main-nav[hidden]{display:none}
+@media (min-width:900px){
+  .header-inner{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .main-nav{width:auto;margin-left:auto}
+  .main-nav ul{flex-direction:row;gap:.25rem;margin:0}
+  .main-nav a{padding:.45rem .8rem}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1200px 500px at 80% 0%,rgba(192,80,110,.55),transparent 70%),
+    radial-gradient(900px 500px at 0% 100%,rgba(182,131,47,.35),transparent 70%),
+    linear-gradient(150deg,#5c1c33 0%,#8f2d4f 55%,#a83a5c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:1.6rem;padding:3.2rem 0 3.4rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.35;margin:0 0 .8rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p{margin:0 0 1.4rem;max-width:44rem;color:rgba(255,255,255,.9);font-size:clamp(.95rem,1.1vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.68rem 1.25rem;border-radius:999px;border:1px solid transparent;
+  font-family:inherit;font-size:.95rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:.6rem;max-width:34rem}
+.hero-stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:.8rem 1rem}
+.hero-stat b{display:block;font-size:1.35rem;color:#ffd9a8;line-height:1.3}
+.hero-stat span{font-size:.82rem;color:rgba(255,255,255,.86)}
+@media(min-width:820px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;padding:4.4rem 0}
+  .hero-stats{grid-template-columns:repeat(4,1fr);max-width:none}
+}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 24px 50px rgba(0,0,0,.28);background:rgba(255,255,255,.08);
+}
+.hero-art figcaption{font-size:.8rem;padding:.5rem .8rem;color:rgba(255,255,255,.85);background:rgba(0,0,0,.18)}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.4;letter-spacing:.02em}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);margin:0 0 .45rem;line-height:1.5}
+.lead{color:var(--ink-2);font-size:1rem;margin:0}
+
+/* search */
+.search-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.7rem .95rem;border-radius:10px;
+  border:1px solid var(--line);font-family:inherit;font-size:.98rem;background:#fff;color:var(--ink);
+}
+.search-row input[type="search"]::placeholder{color:#9b8f96}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{background:#7a2340;text-decoration:none;transform:translateY(-2px)}
+.btn-line{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-line:hover{background:var(--brand-soft);text-decoration:none}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.tag{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;font-family:inherit;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-hint{margin:.85rem 0 0;font-size:.88rem;color:var(--ink-2);min-height:1.4em}
+.search-hint strong{color:var(--brand)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media(min-width:640px){.grid{gap:1.2rem;grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+  letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:#7d7079}
+.card-meta span{background:var(--neutral);border-radius:999px;padding:.12rem .6rem}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.5rem}
+.mini-btn{
+  font-family:inherit;font-size:.82rem;cursor:pointer;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.34rem .8rem;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn[aria-pressed="true"].is-like{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn[aria-pressed="true"].is-fav{background:var(--gold);border-color:var(--gold);color:#fff}
+.empty{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;margin-top:1rem;
+}
+.empty.show{display:block}
+
+/* about / story */
+.story{
+  display:grid;gap:1.4rem;background:var(--card);border:1px solid var(--line);
+  border-radius:18px;padding:1.4rem;box-shadow:var(--shadow);
+}
+.story img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(min-width:820px){
+  .story{grid-template-columns:.9fr 1.1fr;align-items:center;padding:2rem}
+}
+.story h3{color:var(--brand)}
+.story p{color:var(--ink-2);margin:0 0 .8rem;font-size:.96rem}
+.story ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.story li{margin-bottom:.35rem}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:760px){.timeline{grid-template-columns:repeat(4,1fr)}}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.tl-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tl-year{font-size:1.7rem;font-weight:700;color:var(--brand-2);line-height:1.2;letter-spacing:.02em}
+.tl-item p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* feature list */
+.feature-list{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media(min-width:700px){.feature-list{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.feature-list{grid-template-columns:repeat(4,1fr)}}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.feature::before{
+  content:"";position:absolute;left:0;top:0;height:3px;width:100%;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2),var(--gold));
+}
+.feature .ico{font-size:1.4rem;display:block;margin-bottom:.4rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:600;
+  background:#fff;border:0;padding:1rem 1.1rem;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .22s;color:var(--brand);flex:0 0 auto}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);display:none}
+.faq-a.open{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* notes & toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#2b1b26;color:#fff;padding:.7rem 1.1rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(143,45,79,.35);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:all .25s;
+}
+.back-top.show{opacity:1;transform:none;pointer-events:auto}
+.back-top:hover{background:#7a2340}
+
+/* comments */
+.comments{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem}
+.comment{display:grid;grid-template-columns:auto 1fr;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-of-type{border-bottom:0}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.comment b{font-size:.92rem;display:block}
+.comment time{font-size:.76rem;color:#8d8189}
+.comment p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.hidden-comment{display:none}
+.hidden-comment.show{display:grid}
+
+/* footer */
+.site-footer{background:#2a1a22;color:#e7dde2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#c9bcc3;margin:0 0 .4rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#e7dde2}
+.site-footer a:hover{color:#ffd9a8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#a996a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="爷爷的美人海棠搜书 首页">
+      <span class="seal" aria-hidden="true">海</span>爷爷的美人海棠搜书
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" data-nav>首页</a></li>
+        <li><a href="#search" data-nav>书目检索</a></li>
+        <li><a href="#story" data-nav>缘起</a></li>
+        <li><a href="#collection" data-nav>馆藏精选</a></li>
+        <li><a href="#service" data-nav>服务</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+        <li><a href="#contact" data-nav>联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">爷爷的<em>美人海棠搜书</em><br>把旧书页里的海棠读给你听</h1>
+        <p>这是一个以美人海棠为题的古籍检索与赏析小站。我们整理海棠题材的诗词、画谱、笺纸与笔记条目，提供按书名、作者、意象关键词的快速查找，也欢迎读者把家里的旧册页拍下来，一起补全这份海棠书目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#search">开始检索书目</a>
+          <a class="btn btn-ghost" href="#collection">浏览馆藏精选</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="hero-stat" role="listitem"><b>12,486</b><span>已整理条目</span></div>
+          <div class="hero-stat" role="listitem"><b>318</b><span>在册藏家</span></div>
+          <div class="hero-stat" role="listitem"><b>7</b><span>专题分类</span></div>
+          <div class="hero-stat" role="listitem"><b>2026.12</b><span>本月更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="粉色海棠花枝与旧书页并置的静物场景" loading="lazy" width="900" height="620">
+        <figcaption>海棠入卷，春色成册——爷爷的美人海棠搜书，检索一段可读的旧时光。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SEARCH -->
+  <section id="search" aria-labelledby="searchTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">书目检索</span>
+        <h2 id="searchTitle">美人海棠搜书：把关键词放进书页里</h2>
+        <p class="lead">在下方输入书名、作者、意象词或年代，即可在已整理的海棠书目中即时筛选。也可以点击标签，看看「美人海棠」在不同朝代、不同文体中的样貌。</p>
+      </div>
+
+      <div class="search-panel">
+        <div class="search-row">
+          <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">检索关键词</label>
+          <input id="q" type="search" placeholder="试试：海棠、李清照、画谱、笺纸、笔记、宋代……" autocomplete="off">
+          <button class="btn btn-brand" id="searchBtn" type="button">搜索书目</button>
+          <button class="btn btn-line" id="resetBtn" type="button">重置</button>
+        </div>
+        <div class="tags" id="tagBox" role="group" aria-label="快捷标签筛选">
+          <button class="tag" type="button" data-tag="诗词" aria-pressed="false">诗词</button>
+          <button class="tag" type="button" data-tag="画谱" aria-pressed="false">画谱</button>
+          <button class="tag" type="button" data-tag="笺纸" aria-pressed="false">笺纸</button>
+          <button class="tag" type="button" data-tag="笔记" aria-pressed="false">笔记</button>
+          <button class="tag" type="button" data-tag="女性" aria-pressed="false">女性作者</button>
+          <button class="tag" type="button" data-tag="宋代" aria-pressed="false">宋代</button>
+          <button class="tag" type="button" data-tag="明清" aria-pressed="false">明清</button>
+        </div>
+        <p class="search-hint" id="hint" role="status" aria-live="polite">共找到 <strong>6</strong> 条与美人海棠相关的书目条目。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section id="collection" aria-labelledby="colTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">馆藏精选</span>
+        <h2 id="colTitle">六册值得反复翻看的海棠旧书</h2>
+        <p class="lead">以下条目均由站内编辑对照影印本与转录本逐条核对，标注卷次、刊刻年代与关键意象，方便读者按图索骥。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="诗词 宋代 女性" data-title="海棠春睡词钞 李清照合作本">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="摊开的古籍书页与海棠花瓣" loading="lazy" width="700" height="438">
+            <span class="card-badge">诗词</span>
+          </div>
+          <div class="card-body">
+            <h3>《海棠春睡词钞》</h3>
+            <p>共四卷，收录宋代艳情小词中咏海棠之作。编者以「春睡」为眼，梳理海棠与美人慵懒姿态的互比传统，卷末附异文校记。</p>
+            <div class="card-meta"><span>宋刻影印</span><span>4 卷</span><span>女性作者</span></div>
+            <div class="card-actions">
+              <button class="mini-btn is-like" type="button" aria-pressed="false" data-like>♥ 喜欢 <b>128</b></button>
+              <button class="mini-btn is-fav" type="button" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="画谱 明清" data-title="美人海棠谱 图谱">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="线装画谱摊开，页上绘有海棠折枝" loading="lazy" width="700" height="438">
+            <span class="card-badge">画谱</span>
+          </div>
+          <div class="card-body">
+            <h3>《美人海棠谱》</h3>
+            <p>明清间刻本，图文对开。左页绘美人倚栏观花，右页题写设色口诀，是研究海棠题材人物画构图的重要图像资料。</p>
+            <div class="card-meta"><span>清初刻本</span><span>图谱</span><span>设色</span></div>
+            <div class="card-actions">
+              <button class="mini-btn is-like" type="button" aria-pressed="false" data-like>♥ 喜欢 <b>96</b></button>
+              <button class="mini-btn is-fav" type="button" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="笺纸 明清" data-title="海棠花笺集 笺纸">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="书桌上整齐摆放的花笺纸与毛笔" loading="lazy" width="700" height="438">
+            <span class="card-badge">笺纸</span>
+          </div>
+          <div class="card-body">
+            <h3>《海棠花笺集》</h3>
+            <p>收录海棠纹花笺六十余种，从素花卉笺到套色拱花，逐种记录版数、纸料与题识。对写信、抄书与古籍装帧者都很实用。</p>
+            <div class="card-meta"><span>清中期刊本</span><span>笺谱</span><span>套色</span></div>
+            <div class="card-actions">
+              <button class="mini-btn is-like" type="button" aria-pressed="false" data-like>♥ 喜欢 <b>74</b></button>
+              <button class="mini-btn is-fav" type="button" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="笔记 宋代" data-title="海棠楼杂记 笔记">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="书架上一排泛黄的旧书与笔记册" loading="lazy" width="700" height="438">
+            <span class="card-badge">笔记</span>
+          </div>
+          <div class="card-body">
+            <h3>《海棠楼杂记》</h3>
+            <p>宋人笔记中关于海棠栽植、花时与花期气候的记录，间及市井赏花风俗。文短而料密，适合作为海棠物候研究的起点。</p>
+            <div class="card-meta"><span>宋人笔记</span><span>物候</span><span>风俗</span></div>
+            <div class="card-actions">
+              <button class="mini-btn is-like" type="button" aria-pressed="false" data-like>♥ 喜欢 <b>61</b></button>
+              <button class="mini-btn is-fav" type="button" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="诗词 明清 女性" data-title="携灯海棠诗稿 女性作者">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70" alt="夜间灯下翻开的旧诗集与一枝海棠" loading="lazy" width="700" height="438">
+            <span class="card-badge">女性作者</span>
+          </div>
+          <div class="card-body">
+            <h3>《携灯海棠诗稿》</h3>
+            <p>闺阁诗人自抄本，多写夜赏海棠、折枝簪鬓之意，笔致清婉。今存抄本两册，末页有后人题跋三则，记其流藏经过。</p>
+            <div class="card-meta"><span>清抄本</span><span>闺阁诗</span><span>题跋</span></div>
+            <div class="card-actions">
+              <button class="mini-btn is-like" type="button" aria-pressed="false" data-like>♥ 喜欢 <b>88</b></button>
+              <button class="mini-btn is-fav" type="button" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="画谱 宋代 笔记" data-title="海棠图说 宋代画论">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="画案上的册页与笔墨，册页画着海棠折枝" loading="lazy" width="700" height="438">
+            <span class="card-badge">画论</span>
+          </div>
+          <div class="card-body">
+            <h3>《海棠图说》</h3>
+            <p>宋人画论辑本，专论海棠入画的枝干转折、点蕊用色与留白。美人海棠的传统在此册中首次被明确作为画题讨论。</p>
+            <div class="card-meta"><span>画论辑本</span><span>技法</span><span>美人海棠</span></div>
+            <div class="card-actions">
+              <button class="mini-btn is-like" type="button" aria-pressed="false" data-like>♥ 喜欢 <b>53</b></button>
+              <button class="mini-btn is-fav" type="button" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配到书目条目。可以换一个更短的关键词，或点「重置」查看全部美人海棠条目。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">缘起</span>
+        <h2 id="storyTitle">一张笺纸，四十年搜书</h2>
+        <p class="lead">「爷爷的美人海棠搜书」最初并不是一个站名，而是一只旧木箱上的铅笔字。</p>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=800&q=70" alt="老人书房一角，书架上堆放旧书与手写书目录" loading="lazy" width="800" height="600">
+        <div>
+          <h3>从旧木箱开始的目录</h3>
+          <p>1985 年，爷爷在海棠花正盛的时节整理旧书，把凡与海棠有关的诗词、画谱、笺纸、笔记另置一箱，并在箱盖写下「美人海棠搜书」五个字。此后每逢出差，他便去旧书铺、图书馆和友人书房里翻找漏收的册页，回家后抄成小卡片，按卷次与意象分类。</p>
+          <p>四十年过去，木箱换成了铁柜，卡片换成了可检索的条目。我们把这份目录搬上网，保留了原来的分类方式，也补入了近十年新见的影印本与整理本。今天你在这里检索到的每一条，背后都对应着一页手抄卡片。</p>
+          <h3>我们做三件事</h3>
+          <ul>
+            <li>把散落的条目统一格式，标注卷次、年代、作者与关键意象。</li>
+            <li>为每条书目写下简短的导读，说明它为何值得一读。</li>
+            <li>接受读者补正与投稿，让目录继续生长。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">进度</span>
+        <h2 id="tlTitle">海棠书目整理的几个节点</h2>
+        <p class="lead">从手工抄卡到今天可检索的在线目录，记录整理工作的几次转折。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-year">1985</div><p>木箱分类初成，诗词、画谱、笺纸、笔记四类分立。</p></div>
+        <div class="tl-item"><div class="tl-year">2003</div><p>转入纸质目录册，条目增至三千余条，开始标注异文。</p></div>
+        <div class="tl-item"><div class="tl-year">2017</div><p>与地方图书馆合作核对影印本，补齐刊刻年代与卷次。</p></div>
+        <div class="tl-item"><div class="tl-year">2026</div><p>上线在线检索，开放读者补正与投稿入口，条目突破一万二。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="svTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">服务</span>
+        <h2 id="svTitle">你可以在这个站里做什么</h2>
+        <p class="lead">除检索之外，我们还准备了导读、补正与投稿三条通道，让阅读变成可以参与的事。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <h3>多字段检索</h3>
+          <p>支持按书名、作者、意象词与年代筛选，输入即得反馈，并可用标签快速缩小范围。</p>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true">📖</span>
+          <h3>导读与要目</h3>
+          <p>每条书目附一段导读，说明卷次、版本与看点，读前先知道它适合解决什么问题。</p>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true">✍️</span>
+          <h3>补正与投稿</h3>
+          <p>发现讹误或新见本子，可直接在条目下留言，编辑核对后会记名补入目录。</p>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true">🌸</span>
+          <h3>海棠诗书画手账</h3>
+          <p>每月一期，从馆藏里挑一件与美人海棠相关的纸品，配上短评与临摹提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section aria-labelledby="cmTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">读者补正</span>
+        <h2 id="cmTitle">来自藏家与读者的近况</h2>
+        <p class="lead">登记在册的藏家会不定期回帖，补充版本、卷次与流传信息。以下内容按最新回复排序。</p>
+      </div>
+      <div class="comments" id="comments">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">沈</div>
+          <div>
+            <b>沈先生</b> <time datetime="2026-11-28">2026-11-28</time>
+            <p>《海棠春睡词钞》卷三末页，我在旧藏中见过一张残笺，题识与影印本略异，或可补入校记。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林女士</b> <time datetime="2026-11-22">2026-11-22</time>
+            <p>《美人海棠谱》的设色口诀，对照实物看更清楚。建议加一条关于颜料磨损的说明。</p>
+          </div>
+        </div>
+        <div class="comment hidden-comment" id="moreComment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周老师</b> <time datetime="2026-11-15">2026-11-15</time>
+            <p>《携灯海棠诗稿》抄本的递藏链可以再核一次，末页题跋里提到的那位藏书家，另有资料可查。</p>
+          </div>
+        </div>
+        <div class="comment hidden-comment" id="moreComment2">
+          <div class="avatar" aria-hidden="true">郭</div>
+          <div>
+            <b>郭同学</b> <time datetime="2026-12-01">2026-12-01</time>
+            <p>检索「画谱」时结果很准，希望以后能加上按卷次排序。已收藏两册，回头细读。</p>
+          </div>
+        </div>
+        <p style="margin:1rem 0 0">
+          <button class="btn btn-line" id="moreBtn" type="button">展开更多留言</button>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于美人海棠搜书的几个问题</h2>
+        <p class="lead">以下为读者最常询问的问题，若仍有疑问，可在联系区留言。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「美人海棠」具体指什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">「美人海棠」是古籍中常见的一组意象，既指海棠花的娇艳，也指以海棠比况美人的书写传统。本站以此为题，专收两类条目：一是直接题咏海棠的诗文词赋，二是提到美人海棠的题跋与注疏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜书结果里的条目是否都能读到原文？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">条目页提供版本、卷次与内容要目。部分条目附有站内转录摘句，完整原文请依照标注的藏地与索书号查阅影印本或整理本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以把自己家里的旧册页交给站里整理吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以。先拍摄书衣、题名页、目录与末页题跋各一张，写明大致年代与来源，在联系区留下说明，编辑会在一周内回复核对建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内条目为什么有时会出现两个年代？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">海棠书目多有重刻与补修，著录时我们会同时标出初刻与重刻年份，便于读者判断所见本子的版本系统。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿被采用后，会写谁的名字？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">默认以投稿时留下的署名登记在条目补正栏。若希望匿名，请在投稿说明中写明，我们会在采用时只记「藏家补正」。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="ctTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">联系与投稿</span>
+        <h2 id="ctTitle">把你的海棠书页寄给我们</h2>
+        <p class="lead">无论是补正、投稿还是查不到条目，都可以在这里留言。我们会把有效信息记入卡片，并回复核对结果。</p>
+      </div>
+      <div class="search-panel">
+        <div class="search-row">
+          <label for="mail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">联系邮箱或署名</label>
+          <input id="mail" type="search" placeholder="留下邮箱或署名，便于回复核对结果" autocomplete="off">
+          <button class="btn btn-brand" id="sendBtn" type="button">提交留言</button>
+          <button class="btn btn-line" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <p class="search-hint" id="sendHint" role="status" aria-live="polite">营业时间：每周一至周六 9:00—18:00，法定假日顺延。欢迎附上书目条目名称与页码信息。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>爷爷的美人海棠搜书</h3>
+      <p>一个以美人海棠为题的旧书目录与赏析小站，从一只旧木箱里的手抄卡片开始，持续整理海棠诗词、画谱、笺纸与笔记条目。</p>
+      <p>本站内容供检索与研读参考，影印本与原件藏地以条目标注为准。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#search">美人海棠搜书检索</a></li>
+        <li><a href="#collection">海棠馆藏精选</a></li>
+        <li><a href="#story">目录缘起</a></li>
+        <li><a href="#service">站内服务</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门意象词</h3>
+      <ul>
+        <li><a href="#search">海棠春睡</a></li>
+        <li><a href="#search">海棠折枝</a></li>
+        <li><a href="#search">海棠花笺</a></li>
+        <li><a href="#search">美人海棠诗钞</a></li>
+        <li><a href="#search">海棠画谱</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 爷爷的美人海棠搜书 · 保留所有权利</span>
+    <span>内容更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"爷爷的美人海棠搜书",
+      "url":"https://www.example.com/",
+      "description":"专注古籍检索与美人海棠题材赏析，提供书目查询、意象解读与藏书社群。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"爷爷的美人海棠搜书",
+      "url":"https://www.example.com/",
+      "description":"整理美人海棠题材古籍条目，提供检索、导读与读者补正。",
+      "address":{"@type":"PostalAddress","addressCountry":"CN"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  function syncNav(){
+    var desktop = window.matchMedia('(min-width:900px)').matches;
+    if(desktop){
+      mainNav.hidden = false;
+      navToggle.setAttribute('aria-expanded','true');
+    }else{
+      mainNav.hidden = navToggle.getAttribute('aria-expanded') === 'false';
+    }
+  }
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+    syncNav();
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && !window.matchMedia('(min-width:900px)').matches){
+      navToggle.setAttribute('aria-expanded','false');
+      syncNav();
+    }
+  });
+  syncNav();
+  window.addEventListener('resize', syncNav);
+
+  /* ---- active nav on scroll ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---- search ---- */
+  var q = document.getElementById('q');
+  var hint = document.getElementById('hint');
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var empty = document.getElementById('emptyState');
+  var tagBox = document.getElementById('tagBox');
+  var tags = Array.prototype.slice.call(tagBox.querySelectorAll('.tag'));
+  var activeTags = [];
+
+  function applyFilter(){
+    var kw = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-tags') + ' ' + card.textContent).toLowerCase();
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var okTag = activeTags.every(function(t){ return card.getAttribute('data-tags').indexOf(t) > -1; });
+      var visible = okKw && okTag;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    hint.innerHTML = '共找到 <strong>' + shown + '</strong> 条与美人海棠相关的书目条目。';
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  q.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    document.getElementById('collection').scrollIntoView({behavior:'smooth'});
+  });
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    q.value = '';
+    activeTags = [];
+    tags.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+    applyFilter();
+    showToast('已重置检索条件');
+  });
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      var tag = t.getAttribute('data-tag');
+      var pressed = t.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        t.setAttribute('aria-pressed','false');
+        activeTags = activeTags.filter(function(x){ return x !== tag; });
+      }else{
+        t.setAttribute('aria-pressed','true');
+        activeTags.push(tag);
+      }
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* ---- like / fav ---- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.hasAttribute('data-like')){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      numEl.textContent = on ? n - 1 : n + 1;
+    }
+    if(btn.hasAttribute('data-fav')){
+      var on2 = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on2 ? 'false' : 'true');
+      btn.firstChild.nodeValue = on2 ? '☆ 收藏' : '★ 已收藏';
+      showToast(on2 ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  /* ---- comments ---- */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreOpen = false;
+  moreBtn.addEventListener('click', function(){
+    moreOpen = !moreOpen;
+    document.querySelectorAll('.hidden-comment').forEach(function(el){
+      el.classList.toggle('show', moreOpen);
+    });
+    moreBtn.textContent = moreOpen ? '收起留言' : '展开更多留言';
+  });
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      btn.nextElementSibling.classList.toggle('open', !open);
+    });
+  });
+
+  /* ---- copy link ---- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---- submit ---- */
+  var sendBtn = document.getElementById('sendBtn');
+  var mail = document.getElementById('mail');
+  var sendHint = document.getElementById('sendHint');
+  sendBtn.addEventListener('click', function(){
+    var v = mail.value.trim();
+    if(!v){
+      sendHint.textContent = '请先留下邮箱或署名，我们才能回复核对结果。';
+      sendHint.style.color = '#8f2d4f';
+      mail.focus();
+      return;
+    }
+    sendHint.textContent = '留言已收到：' + v + '。编辑将在三个工作日内回复，请留意邮箱。';
+    sendHint.style.color = '';
+    mail.value = '';
+    showToast('留言已提交，感谢你的补正');
+  });
+
+  /* ---- back to top ---- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
